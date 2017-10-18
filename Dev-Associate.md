@@ -1,3 +1,3 @@
 AWS Certified Developer - Associate
 
-[IAM](IAM)
+[IAM](IAM-Intro)
