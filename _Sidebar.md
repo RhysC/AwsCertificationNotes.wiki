@@ -1,0 +1,2 @@
+- AWS Certified Developer - Associate
+- AWS Certified Solutions Architect - Associate
