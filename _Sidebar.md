@@ -1,2 +1,2 @@
-- [AWS Certified Developer - Associate](./DevAssociate)
-- [AWS Certified Solutions Architect - Associate](./SolutionArchAssociate)
+- [[AWS Certified Developer - Associate|Dev Associate]]
+- [[AWS Certified Solutions Architect - Associate|Solution Arch Associate]]
